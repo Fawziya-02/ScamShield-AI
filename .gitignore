@@ -1,0 +1,21 @@
+# Python virtual environments
+venv/
+.venv/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Private information
+.env
+.env.*
+.streamlit/secrets.toml
+
+# VS Code settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+# Local training datasets
+data/*
