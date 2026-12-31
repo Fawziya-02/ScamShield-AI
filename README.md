@@ -36,19 +36,16 @@ ScamShield-AI analyzes message text and provides:
 
 The project uses the SMS Spam Collection dataset from the UCI Machine Learning Repository.
 
-Total messages: 5,574
-
-Training messages: 4,459
-
-Testing messages: 1,115
+- Total messages: 5,574
+- Training messages: 4,459
+- Testing messages: 1,115
 
 The dataset contains two categories:
 
 - Ham: Legitimate SMS messages
 - Spam: Unwanted SMS messages
 
-Dataset source:
-https://archive.ics.uci.edu/dataset/228/sms+spam+collection
+Dataset source: https://archive.ics.uci.edu/dataset/228/sms+spam+collection
 
 The dataset is not included in this repository.
 
@@ -163,12 +160,12 @@ streamlit run app.py
 
 ## Future Improvements
 
-- Improve spam detection recall
-- Test additional machine learning models
-- Improve sensitive-request detection
-- Reduce false-positive warnings
-- Evaluate risk scoring on more messages
-- Improve the user interface
+- Improve spam detection recall.
+- Test additional machine learning models.
+- Improve sensitive-request detection.
+- Reduce false-positive warnings.
+- Evaluate risk scoring on more messages.
+- Improve the user interface.
 
 ## Developer
 
@@ -181,4 +178,3 @@ GitHub: https://github.com/Fawziya-02
 ScamShield-AI is an educational SMS spam detection project.
 
 Its predictions should not be treated as proof that a message is safe or fraudulent.
-
